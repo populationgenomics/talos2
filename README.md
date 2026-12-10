@@ -1,5 +1,7 @@
 # **Talos**
 
+Since the merging of https://github.com/populationgenomics/talos/pull/736, this codebase, plus a number of updates, have been migrated back to the original Talos repository. If you are interested in running Talos, please refer to that codebase: https://github.com/populationgenomics/talos
+
 [![Docs](https://img.shields.io/badge/docs-populationgenomics.github.io%2Ftalos-blue)](https://populationgenomics.github.io/talos/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 ![Test](https://github.com/populationgenomics/automated-interpretation-pipeline/actions/workflows/test.yaml/badge.svg)
